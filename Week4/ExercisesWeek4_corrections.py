@@ -1,23 +1,23 @@
 
-#Exercise 2
+#Exercise 1
 
-"""
+
 i="hello" + "bye"
 print(i)
 
-#ii = "hello" + 2
-#print(ii)
+ii = "hello" + 2
+print(ii)
 
-#iii= 7 + "string"
-#print(iii)
+iii= 7 + "string"
+print(iii)
 
 kr= [2,4,3]
 ys = [5,6,8]
 sumlist = kr + ys
 print(sumlist)
 
-#string_lista = "karo" + kr
-#print(string_lista)
+string_lista = "karo" + kr
+print(string_lista)
 
 float_int = 0.5 + 5
 print(float_int)
@@ -26,8 +26,9 @@ bool1 = True
 bool2 = True
 sum_bool = bool1 + bool2
 print(sum_bool)
-"""
-"""
+
+#Exercice 2
+
 name = input('What is your name? ')
 last_name = input ('What is your last name ? ')
 age = int(input('How old are you? '))
@@ -44,11 +45,10 @@ elif age <= 59:
 else:
     print('You are a senior')
 
-"""
 
 #Exercise 3
 
-"""
+
 import random
 random_number = random.randint(1, 10)
 number = int(input('Adivina el nuemero secreto. Digite un numero: '))
@@ -58,10 +58,10 @@ while number != random_number:
 if number == random_number:
     print('Excelente, adivinaste el numero')
 
-"""
+
 #Ejercicio 4
 
-"""
+
 num1 = int(input("Write number 1: "))
 num2 = int(input("Write number 2: "))
 num3 = int(input("Write number 3: "))
@@ -76,11 +76,11 @@ if num3> num_highest:
 
 print(f"The highest number is {num_highest}")
 
-"""
+
 
 #Exercise 4
 
-"""
+
 print("Write three numbers below: ")
 num1=int(input("Write num1: "))
 num2=int(input("Write num2: "))
@@ -95,11 +95,9 @@ if num3 > num_highest:
     num_highest = num3
     print(f"The highest number is: {num_highest}")
 
-"""
-
 
 #Exercise 5
-"""
+
 scores = []
 
 print("Write the scores you got, when you have finished, please type -1 ")
@@ -149,5 +147,3 @@ for score in scores:
 
 prom_scores = sum_scores / number_of_scores
 print(f"The average of the total score is: {prom_scores}")
-
-"""
