@@ -1,5 +1,5 @@
 #Exercise 1
-"""
+
 def tracklist():
     print("Training season, Maria and Ilusion")
 
@@ -10,10 +10,10 @@ def show_concert():
 
 
 show_concert()
-"""
 
-#Exercise 2
-"""
+
+#Exercise 3
+
 def sum_list(list1):
     sum = 0
     for num in list1:
@@ -24,10 +24,9 @@ my_list = [4, 6, 2, 29]
 sum_list(my_list)
 print(sum_list(my_list))
 
-"""
+
 #Exercise 4
 
-"""
 def reverse(my_string):
     for index in range(len(my_string)-1, -1, -1):
         print(my_string[index])
@@ -36,10 +35,7 @@ def reverse(my_string):
 string1 = "Training Season Over"
 reverse(string1)
 
-"""
-
 #Exercise 5
-"""
 
 def counter (string):
 
@@ -56,10 +52,8 @@ def counter (string):
 
 counter("I used to Play soccer WHEn I was Young")
 
-"""
-
 #Exercise 6
-"""
+
 def separate_string(string2):
     new_list = string2.split("-") #This is to convert the string to list divided with "-"
     print(f"This is the string converted as a list without order it {new_list}")
@@ -72,7 +66,6 @@ def separate_string(string2):
 string_to_order = "python-variable-funcion-computadora-monitor"
 print(separate_string(string_to_order))
 
-"""
 
 #Exercise 7
 
@@ -104,13 +97,12 @@ print(result)
 
 #Exercise 2
 #a)
-"""
+
 def Function():
     My_example = "is this ok?"
 
 print(My_example)
 
-"""
 #b)
 
 number1 = 5
